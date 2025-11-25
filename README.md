@@ -3,7 +3,7 @@
   <h2>👋 Hi there, I'm Vamsikrishna Machavarapu</h3>
   <p><b>Cloud & DevOps Architect </b></p>
   
-  <a href="https://linkedin.com/in/www.linkedin.com/in/vamsi-machavarapu">
+  <a href="https://linkedin.com/in/vamsi-machavarapu">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
 </div>
