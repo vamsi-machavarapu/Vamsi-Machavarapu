@@ -1,10 +1,6 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=250&section=header&text=Principal%20Cloud%20%26%20DevOps%20Architect&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AWS%20|%20Azure%20|%20GCP%20|%20Kubernetes&descAlignY=55&descAlign=50" />
-</div>
-
-<div align="center">
-  <h3>👋 Hi there, I'm Vamsikrishna Machavarapu</h3>
+  <h2>👋 Hi there, I'm Vamsikrishna Machavarapu</h3>
   <p><b>Cloud & DevOps Architect </b></p>
   
   <a href="https://linkedin.com/in/www.linkedin.com/in/vamsi-machavarapu">
